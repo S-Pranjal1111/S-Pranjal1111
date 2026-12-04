@@ -16,6 +16,7 @@ I build websites and tools that have AI working inside them: web apps that call 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [Page Audit AI](https://github.com/S-Pranjal1111/page-audit-ai) | Paste a page's HTML for an instant SEO and accessibility score, then Gemini writes the fixes. [Try it live](https://s-pranjal1111.github.io/page-audit-ai/) | JavaScript, Gemini API |
+| [StudyBuddy AI](https://github.com/S-Pranjal1111/study-buddy-ai) | Paste your study notes and Gemini turns them into flashcards you can flip. [Try it live](https://s-pranjal1111.github.io/study-buddy-ai/) | JavaScript, Gemini API |
 | [AI Form Inbox](https://github.com/S-Pranjal1111/ai-form-inbox) | Contact form backend where Gemini sorts every message, sets a priority, drafts a reply and pings Discord when it's urgent | FastAPI, Gemini API, SQLite |
 | [MP3 Downloader](https://github.com/S-Pranjal1111/mp3-downloader-supabase) | Web app that turns a video link into an MP3 and serves it from cloud storage | Flask, yt-dlp, Supabase |
 
