@@ -2,7 +2,7 @@
 
 I'm a developer from Nepal. I build AI assistants, automation tools and websites, mostly in Python and JavaScript.
 
-- 🔭 Building **[ClearPage](https://clearpage.online)**, a live site that sells printable PDF organizers
+- 🌐 Building websites with AI automation built in
 - 🤖 Experimenting with local LLMs, voice assistants and bots
 - 🌱 Learning APIs, FastAPI and machine learning
 - 🤝 Open to collaborations and freelance work
@@ -11,7 +11,6 @@ I'm a developer from Nepal. I build AI assistants, automation tools and websites
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [ClearPage](https://github.com/S-Pranjal1111/clear-page) | Static store for printable caregiver organizers, with free guides and online checkout. [Live site](https://clearpage.online) | HTML, CSS, GitHub Pages |
 | [Speech-to-Speech Assistant](https://github.com/S-Pranjal1111/Speech-to-Speech-Assistant) | A voice assistant you talk to: speech recognition, a local LLM, and spoken replies | Python, Ollama, Edge TTS |
 | [Manga Discord Bot](https://github.com/S-Pranjal1111/Manga-Discord-Bot) | Discord bot that checks for a new manga chapter every 10 minutes and pings your server | Python, Pycord |
 | [MP3 Downloader](https://github.com/S-Pranjal1111/mp3-downloader-supabase) | Web app that turns a video link into an MP3 and stores it in Supabase for download | Flask, yt-dlp, Supabase |
