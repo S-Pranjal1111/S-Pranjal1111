@@ -1,27 +1,44 @@
 # Hi, I'm Pranjal 👋
 
-I'm a developer from Nepal. I build AI assistants, automation tools and websites, mostly in Python and JavaScript.
+### AI + Web developer from Nepal
 
-- 🌐 Building websites with AI automation built in
-- 🤖 Experimenting with local LLMs, voice assistants and bots
-- 🌱 Learning APIs, FastAPI and machine learning
+I build websites and tools that have AI working inside them: web apps that call LLMs, voice assistants, and automations that do the boring parts for you.
+
+- 🌐 **AI-powered web apps:** sites where an LLM does real work for the user
+- 🤖 **AI assistants:** local LLMs, speech in, speech out
+- ⚙️ **Automation:** bots and scripts that watch, notify and act on their own
 - 🤝 Open to collaborations and freelance work
 
 ## Featured projects
 
+### AI on the web
+
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Speech-to-Speech Assistant](https://github.com/S-Pranjal1111/Speech-to-Speech-Assistant) | A voice assistant you talk to: speech recognition, a local LLM, and spoken replies | Python, Ollama, Edge TTS |
-| [Manga Discord Bot](https://github.com/S-Pranjal1111/Manga-Discord-Bot) | Discord bot that checks for a new manga chapter every 10 minutes and pings your server | Python, Pycord |
-| [MP3 Downloader](https://github.com/S-Pranjal1111/mp3-downloader-supabase) | Web app that turns a video link into an MP3 and stores it in Supabase for download | Flask, yt-dlp, Supabase |
-| [Temu Jarvis](https://github.com/S-Pranjal1111/Temu-Jarvis) | Say an app's name and it opens it on Windows | Python, SpeechRecognition |
-| [Stock prediction](https://github.com/S-Pranjal1111/Less--Trash-Model) | Predicts next-day AAPL returns with XGBoost | Python, pandas, XGBoost |
-| [Daily Prompt Generator](https://github.com/S-Pranjal1111/daily-prompt-generator) | Daily writing and study prompts. [Live site](https://s-pranjal1111.github.io/daily-prompt-generator/) | HTML, CSS, JavaScript |
+| [Page Audit AI](https://github.com/S-Pranjal1111/page-audit-ai) | Paste a page's HTML for an instant SEO and accessibility score, then Gemini writes the fixes. [Try it live](https://s-pranjal1111.github.io/page-audit-ai/) | JavaScript, Gemini API |
+| [MP3 Downloader](https://github.com/S-Pranjal1111/mp3-downloader-supabase) | Web app that turns a video link into an MP3 and serves it from cloud storage | Flask, yt-dlp, Supabase |
+
+### AI assistants and automation
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Speech-to-Speech Assistant](https://github.com/S-Pranjal1111/Speech-to-Speech-Assistant) | Talk to it and it talks back: speech recognition, a local LLM and text-to-speech | Python, Ollama, Edge TTS |
+| [Temu Jarvis](https://github.com/S-Pranjal1111/Temu-Jarvis) | Say an app's name and it opens on Windows | Python, SpeechRecognition |
+| [Manga Discord Bot](https://github.com/S-Pranjal1111/Manga-Discord-Bot) | Checks for a new manga chapter every 10 minutes and pings your Discord server | Python, Pycord |
+
+### Learning machine learning
+
+[Stock prediction with XGBoost](https://github.com/S-Pranjal1111/Less--Trash-Model) · [NLP from scratch: embeddings](https://github.com/S-Pranjal1111/embedding_dim) · [Naive Bayes chatbot](https://github.com/S-Pranjal1111/walmart_chatbot)
 
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,react,html,css,c,cpp,flask,fastapi,supabase,postgres,git,github,vscode" alt="Python, JavaScript, React, HTML, CSS, C, C++, Flask, FastAPI, Supabase, PostgreSQL, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=py,js,react,html,css,flask,fastapi,supabase,git,github" alt="Python, JavaScript, React, HTML, CSS, Flask, FastAPI, Supabase, Git, GitHub" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 </p>
 
 ## Contribution snake
