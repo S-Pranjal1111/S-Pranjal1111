@@ -1,42 +1,33 @@
-# Hi, I'm Pranjal
+# Hi, I'm Pranjal 👋
 
-Data cleaning and spreadsheet work, with a growing focus on Python and automation. Based in Nepal.
+I'm a developer from Nepal. I build AI assistants, automation tools and websites, mostly in Python and JavaScript.
 
-I turn messy Excel, CSV and Google Sheets files into clean, usable data, and I'm learning to automate the repetitive parts.
+- 🔭 Building **[ClearPage](https://clearpage.online)**, a live site that sells printable PDF organizers
+- 🤖 Experimenting with local LLMs, voice assistants and bots
+- 🌱 Learning APIs, FastAPI and machine learning
+- 🤝 Open to collaborations and freelance work
 
-## About
+## Featured projects
 
-- Currently learning Python, automation and AI tools
-- Open to collaborations and freelance work
-
-## Work with me
-
-I take on data-cleaning and web building jobs: fixing Excel, CSV and Google Sheets files so they're ready to analyze or process, and building websites using AI tools.
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [ClearPage](https://github.com/S-Pranjal1111/clear-page) | Static store for printable caregiver organizers, with free guides and online checkout. [Live site](https://clearpage.online) | HTML, CSS, GitHub Pages |
+| [Speech-to-Speech Assistant](https://github.com/S-Pranjal1111/Speech-to-Speech-Assistant) | A voice assistant you talk to: speech recognition, a local LLM, and spoken replies | Python, Ollama, Edge TTS |
+| [Manga Discord Bot](https://github.com/S-Pranjal1111/Manga-Discord-Bot) | Discord bot that checks for a new manga chapter every 10 minutes and pings your server | Python, Pycord |
+| [MP3 Downloader](https://github.com/S-Pranjal1111/mp3-downloader-supabase) | Web app that turns a video link into an MP3 and stores it in Supabase for download | Flask, yt-dlp, Supabase |
+| [Temu Jarvis](https://github.com/S-Pranjal1111/Temu-Jarvis) | Say an app's name and it opens it on Windows | Python, SpeechRecognition |
+| [Stock prediction](https://github.com/S-Pranjal1111/Less--Trash-Model) | Predicts next-day AAPL returns with XGBoost | Python, pandas, XGBoost |
+| [Daily Prompt Generator](https://github.com/S-Pranjal1111/daily-prompt-generator) | Daily writing and study prompts. [Live site](https://s-pranjal1111.github.io/daily-prompt-generator/) | HTML, CSS, JavaScript |
 
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,py,postgres,github,vscode" alt="C, C++, JavaScript, HTML, CSS, Python, PostgreSQL, GitHub, VS Code" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://skillicons.dev/icons?i=py,js,react,html,css,c,cpp,flask,fastapi,supabase,postgres,git,github,vscode" alt="Python, JavaScript, React, HTML, CSS, C, C++, Flask, FastAPI, Supabase, PostgreSQL, Git, GitHub, VS Code" />
 </p>
 
-## GitHub stats
+## Contribution snake
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=S-Pranjal1111&show_icons=true&theme=github_dark&hide_border=true">
-    <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=S-Pranjal1111&show_icons=true&theme=default&hide_border=true">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=S-Pranjal1111&layout=compact&theme=github_dark&hide_border=true">
-    <img alt="Top languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-Pranjal1111&layout=compact&theme=default&hide_border=true">
-  </picture>
-</p>
-
-<!--
-Add this section once you have projects to show (or just pin your best repos on your profile):
-
-## Projects
-
-- [project-name](https://github.com/S-Pranjal1111/project-name): one-line description of what it does
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/S-Pranjal1111/S-Pranjal1111/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/S-Pranjal1111/S-Pranjal1111/output/github-contribution-grid-snake.svg">
+</picture>
